@@ -1,0 +1,20 @@
+<?php
+
+namespace App\Filament\Resources\ContactResource\Pages;
+
+use App\Filament\Resources\ContactResource;
+use Filament\Actions;
+use Filament\Resources\Pages\ListRecords;
+
+class ListContacts extends ListRecords
+{
+    protected static string $resource = ContactResource::class;
+
+    protected function getHeaderActions(): array
+    {
+        // Nonaktifkan tombol 'Create' karena kontak hanya masuk dari frontend
+        return [
+            // Actions\CreateAction::make(), 
+        ];
+    }
+}
